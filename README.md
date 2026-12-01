@@ -46,7 +46,7 @@ My goal is to become a skilled Data Analyst who uses data to solve real-world pr
 📫 Connect With Me
 
 - GitHub: "Kutlwano457" (https://github.com/Kutlwano457)
-- LinkedIn: Add your LinkedIn profile here.
+- LinkedIn: (https://www.linkedin.com/in/kutlwano-ramafoko-a889622a1)
 
 ---
 
