@@ -1,0 +1,46 @@
+FoodYum SQL Analysis – Business Insights
+
+Project Overview
+
+This document outlines the key business questions explored through SQL analysis of the FoodYum practice dataset.
+
+The dataset contains fictional customers, stores, products, orders and order items.
+
+Business Questions
+
+The SQL analysis is designed to answer the following questions:
+
+1. How many customers are in the database?
+2. Which products are available, and what are their prices?
+3. Which products have prices above 30?
+4. What is the total revenue generated from orders?
+5. Which products generate the most revenue?
+6. Which product categories generate the most revenue?
+7. Which stores generate the most revenue?
+8. How much does each customer spend?
+9. What is the average order value?
+
+Key Performance Indicators (KPIs)
+
+- Total number of customers
+- Total revenue
+- Revenue by product
+- Revenue by category
+- Revenue by store
+- Customer spending
+- Average order value
+
+SQL Skills Demonstrated
+
+- SELECT statements
+- WHERE filtering
+- ORDER BY sorting
+- COUNT(), SUM() and AVG() functions
+- GROUP BY
+- JOIN operations
+- Subqueries
+- Data aggregation
+
+Important Note
+
+This project uses fictional practice data created for SQL learning and portfolio development. The queries have been prepared, but their results still need to be executed and validated in PostgreSQL before actual business findings can be reported.
