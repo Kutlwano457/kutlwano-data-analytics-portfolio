@@ -1,53 +1,67 @@
 Hi, I'm Kutlwano Ramafoko! 👋
 
-Aspiring Data Analyst | SQL | Python | Data Analytics
+Aspiring Data Analyst | SQL | Python | Excel | Data Visualisation
 
 Welcome to my data analytics portfolio!
 
-I am an aspiring Data Analyst passionate about transforming raw data into meaningful insights that support better decision-making. I enjoy exploring datasets, identifying patterns, solving problems and communicating insights through data.
+I'm an aspiring Data Analyst passionate about using data to solve problems, discover patterns and support better decision-making.
 
-I am continuously developing my technical skills through practical projects, training and professional certifications.
+I'm continuously developing my technical skills through practical projects, training and hands-on learning.
 
-👩🏽‍💻 Technical Skills
+🛠️ Technical Skills
 
-- SQL: Data querying, filtering, aggregation and data manipulation.
-- Python: Data analysis using Pandas and data manipulation.
-- Data Visualisation: Creating meaningful visual representations of data.
-- Microsoft Excel: Data organisation and analysis.
+- SQL: Queries, filtering, aggregations and data analysis.
+- Python: Pandas and exploratory data analysis.
+- Excel: Formulas, data organisation and sales analysis.
+- Data Visualisation: Charts, dashboards and communicating insights.
 
-📊 Featured Projects
+📊 My Projects
 
-1. FoodYum – SQL Data Analysis
+1. SQL – FoodYum SQL Analysis
 
-- Analysed grocery-related data using SQL.
-- Practised querying, filtering and extracting meaningful information.
+A fictional grocery sales database project exploring customers, products, orders and revenue.
 
-2. International Students Mental Health Analysis
+"View SQL Project" (SQL-Projects/FoodYum-SQL-Analysis)
 
-- Explored student mental health data using Python.
-- Used Pandas to investigate patterns and insights.
+2. Python – Student Mental Health Analysis
+
+A fictional dataset project exploring study hours, sleep, stress and anxiety using Python.
+
+"View Python Project" (Python-Projects/Student-Mental-Health-Analysis)
+
+3. Excel – Sales Performance Analysis
+
+A fictional sales dataset project focused on revenue, product performance and regional sales.
+
+"View Excel Project" (Excel-Projects/Sales-Performance-Analysis)
+
+4. Data Visualisation – Retail Sales Dashboard
+
+A dashboard project focused on presenting retail sales information through visualisations and KPIs.
+
+"View Dashboard Project" (Data-Visualisation/Retail-Sales-Dashboard)
 
 🎓 Certifications & Training
 
-- DataCamp Associate Data Analyst Certification
-- Data Analytics & Visualization Using Python – INFNOVA Technologies, in collaboration with Orange Digital Center Botswana and partners.
+- DataCamp Associate Data Analyst Certification.
+- Data Analytics & Visualisation Using Python – INFNOVA Technologies, Orange Digital Center Botswana and partners.
+
+🎯 My Career Goal
+
+My goal is to become a skilled Data Analyst, gain practical industry experience and use data to create meaningful business insights.
 
 🌱 Currently Learning
 
 - Advanced SQL
-- Python for Data Analytics
+- Python for Data Analysis
+- Excel Analytics
 - Data Visualisation
-- Practical data analysis and storytelling
+- Building practical portfolio projects
 
-🎯 Career Goal
+📫 Let's Connect
 
-My goal is to become a skilled Data Analyst who uses data to solve real-world problems, uncover insights and support informed business decisions.
-
-📫 Connect With Me
-
-- GitHub: "Kutlwano457" (https://github.com/Kutlwano457)
-- LinkedIn: (https://www.linkedin.com/in/kutlwano-ramafoko-a889622a1)
+GitHub: "Kutlwano457" (https://github.com/Kutlwano457)
 
 ---
 
-Thank you for visiting my portfolio! I'm always learning, building and growing.
+Learning, building and growing one project at a time.
