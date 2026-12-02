@@ -2,27 +2,27 @@ Retail Sales Dashboard
 
 Project Overview
 
-This project focuses on presenting retail sales information through visual dashboards. The goal is to turn raw data into clear and useful business insights.
+This project focuses on analyzing and presenting retail sales data through an interactive visual dashboard. The aim is to transform raw sales data into clear, meaningful business insights that support better decision-making.
 
 Dashboard Objectives
 
-- Display total sales revenue.
-- Compare sales across regions.
+- Track total sales revenue.
+- Compare sales performance across regions.
 - Identify top-performing products.
-- Analyse monthly sales trends.
-- Highlight important business performance indicators.
+- Analyze monthly sales trends.
+- Highlight key business performance indicators (KPIs).
 
-Tools & Technologies
+Tools and Technologies
 
-- Data Visualisation
 - Microsoft Excel
-- Charts and Graphs
 - Data Analysis
+- Data Visualization
+- Charts and Graphs
 
-Planned Visualisations
+Planned Visualizations
 
-- Revenue by month.
-- Sales by region.
+- Monthly sales revenue.
+- Sales performance by region.
 - Revenue by product.
 - Product category performance.
 - Key Performance Indicator (KPI) cards.
@@ -32,12 +32,13 @@ Skills Demonstrated
 - Data storytelling.
 - Dashboard planning.
 - Business performance reporting.
-- Communicating insights visually.
+- Visual communication.
+- Analytical thinking.
 
 Project Status
 
-In progress. Visualisations and the completed dashboard will be added as the project develops.
+In progress. Visualizations and the completed dashboard will be added as the project develops.
 
 Data Disclaimer
 
-The project will use fictional practice sales data.
+This project uses fictional practice sales data for learning and demonstration purposes.
