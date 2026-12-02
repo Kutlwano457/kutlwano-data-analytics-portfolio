@@ -1,0 +1,16 @@
+Order_ID,Date,Product,Category,Region,Quantity,Unit_Price
+1001,2026-01-05,Laptop,Electronics,Gauteng,2,8500
+1002,2026-01-08,Headphones,Electronics,Mpumalanga,5,650
+1003,2026-01-12,Office Chair,Furniture,Gauteng,3,1800
+1004,2026-01-15,Desk,Furniture,KwaZulu-Natal,2,2500
+1005,2026-02-03,Mouse,Electronics,Mpumalanga,10,250
+1006,2026-02-07,Laptop,Electronics,Western Cape,1,8500
+1007,2026-02-11,Office Chair,Furniture,Gauteng,4,1800
+1008,2026-02-18,Headphones,Electronics,KwaZulu-Natal,8,650
+1009,2026-03-02,Desk,Furniture,Mpumalanga,3,2500
+1010,2026-03-09,Mouse,Electronics,Gauteng,12,250
+1011,2026-03-14,Laptop,Electronics,KwaZulu-Natal,2,8500
+1012,2026-03-20,Office Chair,Furniture,Western Cape,5,1800
+1013,2026-04-04,Headphones,Electronics,Gauteng,6,650
+1014,2026-04-10,Desk,Furniture,Western Cape,2,2500
+1015,2026-04-16,Mouse,Electronics,Mpumalanga,15,250
