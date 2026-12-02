@@ -21,25 +21,25 @@ I'm continuously developing my technical skills through practical projects, trai
 
 A fictional grocery sales database project exploring customers, products, orders and revenue.
 
-"View SQL Project" (SQL-Projects/FoodYum-SQL-Analysis)
+[View SQL Project](./SQL-Projects/FoodYum-SQL-Analysis/)
 
 2. Python – Student Mental Health Analysis
 
 A fictional dataset project exploring study hours, sleep, stress and anxiety using Python.
 
-"View Python Project" (Python-Projects/Student-Mental-Health-Analysis)
+[View Python Project](./Python-Projects/Student-Mental-Health-Analysis/)
 
 3. Excel – Sales Performance Analysis
 
 A fictional sales dataset project focused on revenue, product performance and regional sales.
 
-"View Excel Project" (Excel-Projects/Sales-Performance-Analysis)
+[View Excel Project](./Excel-Projects/Sales-Performance-Analysis/)
 
 4. Data Visualisation – Retail Sales Dashboard
 
 A dashboard project focused on presenting retail sales information through visualisations and KPIs.
 
-"View Dashboard Project" (Data-Visualisation/Retail-Sales-Dashboard)
+[View Dashboard Project](./Data-Visualisation/Retail-Sales-Dashboard/)
 
 🎓 Certifications & Training
 
