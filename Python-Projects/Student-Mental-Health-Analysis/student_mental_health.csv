@@ -1,0 +1,16 @@
+Student_ID,Gender,Age,Study_Hours,Sleep_Hours,Stress_Level,Anxiety_Level
+1,Female,21,5,7,High,Medium
+2,Male,23,3,6,Medium,Low
+3,Female,20,6,8,Low,Low
+4,Male,22,8,5,High,High
+5,Female,24,4,6,Medium,Medium
+6,Female,19,7,8,Low,Low
+7,Male,25,2,5,High,High
+8,Female,22,5,7,Medium,Medium
+9,Male,21,4,6,Medium,Low
+10,Female,23,8,7,Low,Low
+11,Male,20,6,5,High,High
+12,Female,25,3,8,Medium,Medium
+13,Female,21,7,7,Low,Low
+14,Male,24,5,6,Medium,Medium
+15,Female,22,2,5,High,High
